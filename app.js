@@ -3,8 +3,9 @@ const express = require("express");
 const mongoose = require("mongoose");
 const helmet = require("helmet");
 const cors = require("cors");
-const limiter = require("./utils/limiter");
 const { errors } = require("celebrate");
+
+const limiter = require("./utils/limiter");
 const { PORT, mongoUrl } = require("./utils/config");
 const mainRouter = require("./routes/index");
 
