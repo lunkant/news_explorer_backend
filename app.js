@@ -13,6 +13,7 @@ const errorHandler = require("./middlewares/error-handler");
 const { requestLogger, errorLogger } = require("./middlewares/logger");
 
 const app = express();
+app.set("trust proxy", 1);
 mongoose
   .connect(mongoUrl)
   .then(() => console.log("Connected to MongoDB"))

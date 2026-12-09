@@ -2,8 +2,8 @@
 
 REST API for News Explorer: users sign up, sign in, and save news articles to their profile.
 
-**API:** TODO https://api.YOURNAME.ftp.sh
-**Frontend:** TODO https://YOURNAME.ftp.sh
+**API:** TODO https://api.news-explorer.ftp.sh
+**Frontend:** TODO https://news-explorer.ftp.sh
 **Frontend repo:** https://github.com/lunkant/news_explorer_frontend
 
 ## Tech
