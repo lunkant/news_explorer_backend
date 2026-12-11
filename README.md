@@ -17,9 +17,9 @@ Node.js, Express, MongoDB + Mongoose, JWT, bcryptjs, celebrate/Joi, winston, hel
 | POST   | /signup              | no   | Create a user (name, email, password)     |
 | POST   | /signin              | no   | Returns a JWT                             |
 | GET    | /users/me            | yes  | Returns the current user's name and email |
-| GET    | /articles            | yes  | TODO                                      |
-| POST   | /articles            | yes  | TODO                                      |
-| DELETE | /articles/:articleId | yes  | TODO                                      |
+| GET    | /articles            | yes  |                                           |
+| POST   | /articles            | yes  |                                           |
+| DELETE | /articles/:articleId | yes  |                                           |
 
 ## Run locally
 
